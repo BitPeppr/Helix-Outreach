@@ -5,7 +5,8 @@
         "core": "*",
         "radio": "*",
         "pxt-PlanetX": "github:elecfreaks/pxt-planetx#v1.6.3",
-        "microphone": "*"
+        "microphone": "*",
+        "pxt-nezha": "github:elecfreaks/pxt-nezha#v1.3.10"
     },
     "files": [
         "main.blocks",
