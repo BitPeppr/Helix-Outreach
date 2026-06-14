@@ -6,7 +6,8 @@
         "radio": "*",
         "pxt-PlanetX": "github:elecfreaks/pxt-planetx#v1.6.3",
         "microphone": "*",
-        "pxt-nezha": "github:elecfreaks/pxt-nezha#v1.3.10"
+        "pxt-nezha": "github:elecfreaks/pxt-nezha#v1.3.10",
+        "joystickbit": "github:tinkertanker/pxt-joystickbit#v1.0.5"
     },
     "files": [
         "main.blocks",
